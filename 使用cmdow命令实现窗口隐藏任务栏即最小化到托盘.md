@@ -52,10 +52,11 @@ uld if executing/opening the file directly.
 cmdow @ /hid
 for /f %%a in ('cmdow /t') do cmdow %%a /cls
 -----------------------------------------------------------------------------
-下载 >> [cmdow.rar](https://guanghou-my.sharepoint.com/personal/rer_get365_pw/_layouts/15/guestaccess.aspx?docid=094b3140a74cc4a668f4380fecd3ba0e9&authkey=AeI9ly4FHEEWJFGUU9obRJI&e=1fc686f9e5b443c585ecbb1f6ac8e7d3)
------------------------------------------------------------------------------
 另外一5.5KB的命令行工具CloseAll.exe，能瞬间关闭任务栏所有窗口
 ```
+下载 >> [cmdow.rar](https://guanghou-my.sharepoint.com/personal/rer_get365_pw/_layouts/15/guestaccess.aspx?docid=094b3140a74cc4a668f4380fecd3ba0e9&authkey=AeI9ly4FHEEWJFGUU9obRJI&e=1fc686f9e5b443c585ecbb1f6ac8e7d3)
+-----------------------------------------------------------------------------
+
 我只是来上效果图滴~哈哈
 ![1](http://upload-images.jianshu.io/upload_images/927838-ae97affdcfead900.jpg?imageMogr2/auto-orient/)
 ![2](http://upload-images.jianshu.io/upload_images/927838-6dc1022da02989da.jpg?imageMogr2/auto-orient/)
