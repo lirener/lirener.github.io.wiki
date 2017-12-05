@@ -80,3 +80,20 @@ ws://tracker.btsync.buzz:6969/announce
 1. 为人做服务器：[http://127.0.0.1:8000/announce](http://127.0.0.1:8000/announce)
 
 1. 下载所有磁力：[http://127.0.0.1:8000/scrape](http://127.0.0.1:8000/scrape)
+
+
+***
+
+# 文章后续……
+
+其实windows根本不用这么麻烦和这么累 因为是有程序直接打开设置start就做tracker了
+
+只是本文的主要价值观在于学习 探讨 方便以后的命令行一键运行而已
+
+* 懒人频道：
+BitComet Tracker 简介[windows]：[https://www.bitcomet.com/cn/tools/tracker](https://www.bitcomet.com/cn/tools/tracker)
+
+下载这里面的 [BitCometTracker_0.5.zip](https://guanghou-my.sharepoint.com/personal/rer_get365_pw/_layouts/15/guestaccess.aspx?docid=03f7fa772270c438fa259708b6ad1495d&authkey=AfLFfcviqGvtDRTHWySTaAU&e=aa56b47f86494e7cb2ccd702b9d63aa7) 即可一键开启tracker做服务器
+
+只不过官网已经禁止下载了 (其实是需要特殊手段 才能下载 比如SSR)
+
