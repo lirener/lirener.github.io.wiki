@@ -12,4 +12,4 @@
 
 5. [使用node安装bittorrent tracker建立tracker服务器(教程)](https://github.com/lirener/lirener.github.io/wiki/%E4%BD%BF%E7%94%A8node%E5%AE%89%E8%A3%85bittorrent-tracker%E5%BB%BA%E7%AB%8Btracker%E6%9C%8D%E5%8A%A1%E5%99%A8(%E6%95%99%E7%A8%8B))
 
-6. [解决tracker客户端tcp连接数太多造成 系统卡顿问题 bittorrent tracker优化](https://github.com/lirener/lirener.github.io/wiki/%E8%A7%A3%E5%86%B3tracker%E5%AE%A2%E6%88%B7%E7%AB%AFtcp%E8%BF%9E%E6%8E%A5%E6%95%B0%E5%A4%AA%E5%A4%9A%E9%80%A0%E6%88%90-%E7%B3%BB%E7%BB%9F%E5%8D%A1%E9%A1%BF%E9%97%AE%E9%A2%98-bittorrent-tracker%E4%BC%98%E5%8C%96)
+6. [解决tracker客户端tcp连接数太多造成 系统卡顿问题 [bittorrent tracker优化]](https://github.com/lirener/lirener.github.io/wiki/%E8%A7%A3%E5%86%B3tracker%E5%AE%A2%E6%88%B7%E7%AB%AFtcp%E8%BF%9E%E6%8E%A5%E6%95%B0%E5%A4%AA%E5%A4%9A%E9%80%A0%E6%88%90-%E7%B3%BB%E7%BB%9F%E5%8D%A1%E9%A1%BF%E9%97%AE%E9%A2%98-bittorrent-tracker%E4%BC%98%E5%8C%96)
