@@ -11,3 +11,14 @@
 登录如图`ssh root@6.6.6.6`秒登陆无需密码
 
 路由器这个添加SSH密匙的位置就是> /etc/dropbear/authorized_keys文件
+
+
+***
+
+由于路由器的ssh安装 端口转发无法保护22端口
+所以才这样 虽然开着对内网 顺便把图中2个打勾的也取消掉 禁止密码登录 只允许SSH密匙KEY登录
+其他工具比如WinSCP、putty登录也试过没问题
+但是其他工具要用其他工具生成公私匙然后添加到路由器中 putty生成的 WinSCP也能用
+直接上传***.pub的公钥文件内容就行因为内容和authorized_keys是一样的我看过~但是工具生成的就要authorized_keys文件了
+![putty](https://image.ibb.co/fjaR26/1111111111.png)
+![winspc](https://image.ibb.co/n46S9m/222222222222.png)
