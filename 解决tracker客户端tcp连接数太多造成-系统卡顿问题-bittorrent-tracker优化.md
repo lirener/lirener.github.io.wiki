@@ -37,7 +37,8 @@
 > [解决TCP连接数过多的问题](http://www.cppblog.com/yehao/articles/146984.html)
 
 ![sysctl.conf](https://image.ibb.co/ipy2aR/121212.png)
-原路由器/etc/sysctl.conf配置如下：[sysctl.conf](https://raw.githubusercontent.com/lirener/lirener.github.io/master/%E8%B7%AF%E7%94%B1%E5%99%A8sysctl%E9%BB%98%E8%AE%A4.conf)
+原路由器/etc/sysctl.conf配置如连接：
+[sysctl.conf](https://raw.githubusercontent.com/lirener/lirener.github.io/master/%E8%B7%AF%E7%94%B1%E5%99%A8sysctl%E9%BB%98%E8%AE%A4.conf)
 
 `net.ipv4.tcp_keepalive_time=30`
 
