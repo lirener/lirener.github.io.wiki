@@ -20,5 +20,6 @@
 其他工具比如WinSCP、putty登录也试过没问题
 但是其他工具要用其他工具生成公私匙然后添加到路由器中 putty生成的 WinSCP也能用
 直接上传***.pub的公钥文件内容就行因为内容和authorized_keys是一样的我看过~但是工具生成的就要authorized_keys文件了
+
 ![putty](https://image.ibb.co/fjaR26/1111111111.png)
 ![winspc](https://image.ibb.co/n46S9m/222222222222.png)
