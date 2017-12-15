@@ -36,7 +36,7 @@
 
 > [解决TCP连接数过多的问题](http://www.cppblog.com/yehao/articles/146984.html)
 
-
+![sysctl.conf](https://image.ibb.co/ipy2aR/121212.png)
 原路由器/etc/sysctl.conf配置如下：[sysctl.conf](https://raw.githubusercontent.com/lirener/lirener.github.io/master/%E8%B7%AF%E7%94%B1%E5%99%A8sysctl%E9%BB%98%E8%AE%A4.conf)
 
 `net.ipv4.tcp_keepalive_time=30`
@@ -49,14 +49,17 @@
 
 `net.ipv4.tcp_tw_recycle=1`
 
-增加与修改以上的内容就行了……
+增加与修改以上的内容就行了……（值得一提要先下载回本地修改完再上传 不然权限不足修改保存失败等问题）
 
+------------
 
 # bittorrent-tracker配置设置(server.js)
 
 路径：
 > E:\SublimeText3\node-8.9.1x64\node_modules\npm\node_modules\tar\node_modules\minizlib\node_modules\bittorrent-tracker\server.js
+
 默认是10分钟更新一次tracker 但是用户多了这个频率太快 新的还没进来旧的就又来更新了……
+
 建议修改成半小时~1小时 我也才几百个种子就吃不消了 我已经改成了2小时……
 
     `: 10 * 60 * 1000 // 10 min`
@@ -64,3 +67,8 @@
 
     `: 120 * 60 * 1000 // 120 min`
 ![server.js](https://image.ibb.co/i3xss6/56565656.png)
+
+## 总结：
+> 这样配置的好处就是你不卡了 当然也有缺点
+
+> 原来tracker是高速现在变成龟速+等待 外面排队进来的人就多了也等的久了
