@@ -4,7 +4,7 @@
 
 1. [使用curl或ip命令查看自己IP以及IP归属地查询](https://github.com/lirener/lirener.github.io/wiki/%E4%BD%BF%E7%94%A8curl%E5%91%BD%E4%BB%A4%E6%9F%A5%E7%9C%8B%E8%87%AA%E5%B7%B1IP%E4%BB%A5%E5%8F%8AIP%E5%BD%92%E5%B1%9E%E5%9C%B0%E6%9F%A5%E8%AF%A2)
 
-2. [路由器ssh一键登录](http://bl.lorzl.ml/wordpress/2017/11/30/%E8%B7%AF%E7%94%B1%E5%99%A8ssh%E4%B8%80%E9%94%AE%E7%99%BB%E5%BD%95/)
+2. [路由器ssh一键登录](https://github.com/lirener/lirener.github.io/wiki/%E8%B7%AF%E7%94%B1%E5%99%A8SSH%E4%B8%80%E9%94%AE%E7%99%BB%E5%BD%95)
 
 3. [iptables的正确用法(教程制作中)](https://www.baidu.com/s?ie=utf-8&f=8&rsv_bp=0&rsv_idx=1&tn=baidu&wd=iptables%E7%9A%84%E6%AD%A3%E7%A1%AE%E7%94%A8%E6%B3%95)
 
