@@ -13,6 +13,8 @@
 
 路由器这个添加SSH密匙的位置就是> /etc/dropbear/authorized_keys文件
 
+如果不在的话用WinSCP爆搜一下authorized_keys文件名 就会找到的 我换路由器了 搜索到不止一个
+
 ***
 
 puttygen.exe是生成putty.exe的KEY用的 (我们不利用他来生成 只利用他来转换)
