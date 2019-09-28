@@ -15,6 +15,9 @@
 
 如果不在的话用WinSCP爆搜一下authorized_keys文件名 就会找到的 我换路由器了 搜索到不止一个
 
+挂了U盘后 出现自动登录失效的话 检查 U盘的OPT路径下的 authorized_keys 文件
+
+我搜索到路径在/media/o_p_t_img/home/admin/.ssh 其中这个/.ssh/是隐藏的
 ***
 
 puttygen.exe是生成putty.exe的KEY用的 (我们不利用他来生成 只利用他来转换)
