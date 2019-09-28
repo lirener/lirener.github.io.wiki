@@ -1,5 +1,6 @@
 
 网络上一堆文章看傻了也学不会 一张图片就搞定……
+![密匙生成](https://wx1.sinaimg.cn/large/0066ebxvgy1g7ffx19fl5j30sh0kfjta.jpg?imageMogr2/auto-orient/)
 ![路由器设置](http://upload-images.jianshu.io/upload_images/927838-92049a5563e5ba18.png?imageMogr2/auto-orient/)
 
 【`ssh-keygen`】命令 一路回车 生成公+私密匙
