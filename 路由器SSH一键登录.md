@@ -13,6 +13,12 @@
 
 路由器这个添加SSH密匙的位置就是> /etc/dropbear/authorized_keys文件
 
+***
+
+puttygen.exe是生成putty.exe的KEY用的 (我们不利用他来生成 只利用他来转换)
+利用【ssh-keygen】生成的【id_rsa】文件 
+使用puttygen.exe转换-导入密匙 然后点击 保存私匙 生成id_rsa.ppk
+![转换密匙](https://i.ibb.co/gS0XZgB/QQ-20190928204149.jpg)
 
 ***
 
