@@ -3,7 +3,7 @@
 
 之前设置不正确 导致用户进不来 把路由器挤爆了
 
-<a href="https://ibb.co/DKsHMd7"><img src="https://i.ibb.co/9Yzk4Pq/233.gif" alt="233" border="0" /></a>
+<a href="https://photo.weibo.com/5588835961/photos/detail/photo_id/4422370742894679/album_id/4180462657517802"><img src="https://wx1.sinaimg.cn/large/0066ebxvgy1g7hzdj4ak7g30r10eju0y.gif" alt="233" border="0" /></a>
 
 所以现在 特别发个正确的设置教程 方便以后自己忘了 如何正确设置路由器
 
