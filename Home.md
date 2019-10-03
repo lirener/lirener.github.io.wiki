@@ -16,7 +16,7 @@
 
 7. [路由器 正确设置 解决UDP批量连接卡顿！~](https://github.com/lirener/lirener.github.io/wiki/%E8%B7%AF%E7%94%B1%E5%99%A8-%E6%AD%A3%E7%A1%AE%E8%AE%BE%E7%BD%AE-%E8%A7%A3%E5%86%B3UDP%E6%89%B9%E9%87%8F%E8%BF%9E%E6%8E%A5%E5%8D%A1%E9%A1%BF%EF%BC%81~)
 
-
+8. [正确配置 路由器dnsmasq解决GFW(国防网)劫持](https://github.com/lirener/lirener.github.io/wiki/%E6%AD%A3%E7%A1%AE%E9%85%8D%E7%BD%AE-%E8%B7%AF%E7%94%B1%E5%99%A8dnsmasq%E8%A7%A3%E5%86%B3GFW(%E5%9B%BD%E9%98%B2%E7%BD%91)%E5%8A%AB%E6%8C%81)
 
 
 
