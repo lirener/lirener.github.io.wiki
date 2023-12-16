@@ -52,25 +52,47 @@ npm命令就是node安装程序要进安装目录
 ![网页内容测试](http://upload-images.jianshu.io/upload_images/927838-b4cad911c55c1f65.png?imageMogr2/auto-orient/)
 
 最后要分享一下我做的tracker服务器……不然不就白搞了？哦对了 忘记说了 做完这些步骤你是内网tracker！
-```
-http://tracker.btsync.ga:80/announce
-http://tracker.btsync.tk:443/announce
-http://tracker.btsync.buzz:6969/announce
-udp://tracker.btsync.buzz:6969/announce
-http://tracker.btsync.buzz:2710/announce
-udp://tracker.btsync.buzz:2710/announce
-http://tracker.btsync.cf:2710/announce
-udp://tracker.btsync.cf:2710/announce
-http://tracker.btsync.cf:6969/announce
-udp://tracker.btsync.cf:6969/announce
-```
+
+~http://tracker.btsync.ga:80/announce~
+
+~http://tracker.btsync.tk:443/announce~
+
+~http://tracker.btsync.buzz:6969/announce~
+
+~udp://tracker.btsync.buzz:6969/announce~
+
+~http://tracker.btsync.buzz:2710/announce~
+
+~udp://tracker.btsync.buzz:2710/announce~
+
+~http://tracker.btsync.cf:2710/announce~
+
+~udp://tracker.btsync.cf:2710/announce~
+
+~http://tracker.btsync.cf:6969/announce~
+
+~udp://tracker.btsync.cf:6969/announce~
+
+~ws://tracker.btsync.cf:2710/announce~
+
+~ws://tracker.btsync.cf:6969/announce~
+
+~ws://tracker.btsync.buzz:2710/announce~
+
+~ws://tracker.btsync.buzz:6969/announce~
+
 
 ```
-ws://tracker.btsync.cf:2710/announce
-ws://tracker.btsync.cf:6969/announce
-ws://tracker.btsync.buzz:2710/announce
-ws://tracker.btsync.buzz:6969/announce
+http://bt.rer.lol:6969/announce
+udp://bt.rer.lol:6969/announce
 ```
+
+查询 ip： <a href="https://github.com/game-turn-over-skill-group/ip-site">如何使用ip命令查询归属地</a>
+```bat
+C:\Users\Administrator\Desktop>ip ipv4.rer.lol
+C:\Users\Administrator\Desktop>ip ipv6.rer.lol
+```
+
 
 除非你有公网IP或者路由器端口转发进来到你本机端口 才能给别人用 不过我想一般安装这个tracker的人都知道吧
 
@@ -93,7 +115,7 @@ ws://tracker.btsync.buzz:6969/announce
 * 懒人频道：
 BitComet Tracker 简介[windows]：[https://www.bitcomet.com/cn/tools/tracker](https://www.bitcomet.com/cn/tools/tracker)
 
-下载这里面的 [BitCometTracker_0.5.zip](https://guanghou-my.sharepoint.com/personal/rer_get365_pw/_layouts/15/guestaccess.aspx?docid=03f7fa772270c438fa259708b6ad1495d&authkey=AfLFfcviqGvtDRTHWySTaAU&e=aa56b47f86494e7cb2ccd702b9d63aa7) 即可一键开启tracker做服务器
+下载这里面的 [BitCometTracker_0.5.zip](https://github.com/lirener/lirener.github.io/blob/c1d7fbb55c805950abc2e65a1bb2f87d97068bd5/File/BitCometTracker_0.5%5B%E5%81%9A%E6%9C%8D%E5%8A%A1%E5%99%A8tracker%5D%E7%A7%8D%E5%AD%90%E5%9F%BA%E5%9C%B0.zip) 即可一键开启tracker做服务器
 
 只不过官网已经禁止下载了 (其实是需要特殊手段 才能下载 比如SSR)
 
