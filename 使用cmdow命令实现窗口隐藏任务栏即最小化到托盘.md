@@ -61,3 +61,10 @@ for /f %%a in ('cmdow /t') do cmdow %%a /cls
 ![1](http://upload-images.jianshu.io/upload_images/927838-ae97affdcfead900.jpg?imageMogr2/auto-orient/)
 ![2](http://upload-images.jianshu.io/upload_images/927838-6dc1022da02989da.jpg?imageMogr2/auto-orient/)
 ![3](http://upload-images.jianshu.io/upload_images/927838-90a76f1b62bfe64f.png?imageMogr2/auto-orient/)
+
+-------------------------------------------------
+
+这篇文章 已经过时了 我现在使用的是[CommandTrayHost]（回头我会出一篇详细的教程）：
+https://github.com/rexdf/CommandTrayHost
+
+
