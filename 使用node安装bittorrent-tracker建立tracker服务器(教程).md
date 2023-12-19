@@ -83,8 +83,9 @@ npm命令就是node安装程序要进安装目录
 
 
 ```
-http://bt.rer.lol:6969/announce
-udp://bt.rer.lol:6969/announce
+udp://bt.rer.lol:2710/announce
+http://ipv6.rer.lol:6969/announce
+udp://ipv4.rer.lol:6969/announce
 ```
 
 查询 ip： <a href="https://github.com/game-turn-over-skill-group/ip-site">如何使用ip命令查询归属地</a>
