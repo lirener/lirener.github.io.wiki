@@ -58,6 +58,8 @@
 
 `由于 padavan 没有sysctl.conf 所以更新这个TCP优化教程：https://www.right.com.cn/forum/thread-7273870-1-1.html`
 
+`半连接队列溢出 参考资料：https://www.cnblogs.com/morse/articles/15186960.html`
+
 ```
 sysctl -a //查看 -a 所有
 sysctl net.ipv4.tcp_keepalive_time	//状态保持时间 默认1800秒
