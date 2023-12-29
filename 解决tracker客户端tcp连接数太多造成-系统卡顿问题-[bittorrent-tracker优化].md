@@ -66,6 +66,7 @@ sysctl net.ipv4.tcp_keepalive_intvl	//每次请求的间隔时间 默认30
 sysctl net.ipv4.tcp_syncookies		//避免SYN半连接队列被攻击SYN包填满 默认0=关闭
 sysctl net.ipv4.tcp_tw_recycle		//优化TIME_WAIT状态回收算法是否启动，但启动可能导致NAT网络用户无法3次握手 默认=01启用
 sysctl net.ipv4.tcp_fin_timeout		//本端断开的socket连接，保持在FIN-WAIT-2状态的时间 默认40
+sysctl net.ipv4.tcp_max_syn_backlog	//TCP协议的SYN队列的最大长度。默认128
 sysctl net.netfilter.nf_conntrack_udp_timeout		//检测UDP连接后空闲时间多久后超时 默认50
 sysctl net.netfilter.nf_conntrack_tcp_timeout_fin_wait	//TCP连接关闭后，等待远程端点发送FIN的超时时间 默认120
 sysctl net.netfilter.nf_conntrack_tcp_timeout_time_wait	//TCP连接关闭后，等待所有分节被丢弃的超时时间 默认120
@@ -83,6 +84,7 @@ sysctl -w net.ipv4.tcp_keepalive_probes=2
 sysctl -w net.ipv4.tcp_keepalive_intvl=2
 sysctl -w net.ipv4.tcp_syncookies=1
 sysctl -w net.ipv4.tcp_tw_recycle=0
+sysctl -w net.ipv4.tcp_max_syn_backlog=8192
 sysctl -w net.netfilter.nf_conntrack_udp_timeout=15
 sysctl -w net.netfilter.nf_conntrack_tcp_timeout_fin_wait=15
 sysctl -w net.netfilter.nf_conntrack_tcp_timeout_time_wait=15
@@ -102,6 +104,7 @@ echo 1800     > /proc/sys/net/netfilter/nf_conntrack_tcp_timeout_established
 echo 15       > /proc/sys/net/netfilter/nf_conntrack_icmp_timeout
 echo 15       > /proc/sys/net/netfilter/nf_conntrack_udp_timeout
 #------------------------
+echo 8192     > /proc/sys/net/ipv4/tcp_max_syn_backlog
 echo 1        > /proc/sys/net/ipv4/tcp_syncookies
 echo 0        > /proc/sys/net/ipv4/tcp_tw_recycle
 echo 10       > /proc/sys/net/netfilter/nf_conntrack_tcp_timeout_syn_sent
