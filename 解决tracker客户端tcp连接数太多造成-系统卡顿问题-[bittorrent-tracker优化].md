@@ -117,6 +117,9 @@ echo 15       > /proc/sys/net/netfilter/nf_conntrack_tcp_timeout_last_ack
 echo 15       > /proc/sys/net/netfilter/nf_conntrack_tcp_timeout_time_wait
 ```
 
+最新版sysctl.conf配置参考：https://github.com/game-turn-over-skill-group/Padavan-Opentracker6/blob/main/sysctl%3D(openwrt).conf
+
+
 ![路由器初始化连接设置](https://raw.githubusercontent.com/lirener/lirener.github.io/master/Image/%E8%B7%AF%E7%94%B1%E5%99%A8%E5%88%9D%E5%A7%8B%E5%8C%96%E4%BC%98%E5%8C%96%E8%BF%9E%E6%8E%A5%E8%AE%BE%E7%BD%AE.png)
 
 ------------
