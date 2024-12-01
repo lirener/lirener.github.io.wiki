@@ -13,3 +13,5 @@
 4=正确的dnsmasq配置直接解析固定地址
 
 <a href="https://wx2.sinaimg.cn/large/0066ebxvgy1g7lie9pishj30kq0dvmx8.jpg"><img src="https://wx2.sinaimg.cn/large/0066ebxvgy1g7lie9pishj30kq0dvmx8.jpg" alt="4-dnsmasq" border="0" /></a>
+
+> 2024年12月01日 18:21:40 此方法类似于改hosts 只是修改路由器DNS请求返回的IP 已失效 请无视
