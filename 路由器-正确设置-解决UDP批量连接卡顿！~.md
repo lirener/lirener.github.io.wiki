@@ -7,6 +7,11 @@
 
 所以现在 特别发个正确的设置教程 方便以后自己忘了 如何正确设置路由器
 
+> 友情提示：tp-link路由器设置已经过期 当前30分钟间隔 不管是tcp/udp 给予5000包/秒的速率都是不够用的 可能要4倍=2w
+
+> 由于不知道哪个地方限制了udp速率 只能增大tracker请求间隔来临时解决
+> 2024年12月01日 18:18:32
+
 ## ①级`tp-link`路由器设置=默认 ##
 
 <a href="https://ibb.co/hsVfLLH"><img src="https://i.ibb.co/TctLYYR/1-tp-link.jpg" alt="1-tp-link" border="0" /></a>
